@@ -1,4 +1,4 @@
-build/m: src/main.c
+build/m: src/main.c include/card.h
 	mkdir -p build
-	gcc src/main.c -o build/m
+	gcc -Iinclude src/main.c -o build/m
 
